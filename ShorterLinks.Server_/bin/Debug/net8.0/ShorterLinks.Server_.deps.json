@@ -14,6 +14,7 @@
           "Microsoft.EntityFrameworkCore.Design": "8.0.21",
           "Microsoft.EntityFrameworkCore.Relational": "8.0.21",
           "Microsoft.EntityFrameworkCore.SqlServer": "8.0.21",
+          "Microsoft.EntityFrameworkCore.Tools": "8.0.21",
           "Microsoft.IdentityModel.Tokens": "8.14.0",
           "Swashbuckle.AspNetCore": "6.6.2",
           "System.IdentityModel.Tokens.Jwt": "8.14.0"
@@ -413,6 +414,20 @@
           }
         }
       },
+<<<<<<< HEAD
+      "Microsoft.EntityFrameworkCore.Tools/8.0.21": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Design": "8.0.21"
+        }
+      },
+      "Microsoft.Extensions.ApiDescription.Server/6.0.5": {},
+      "Microsoft.Extensions.Caching.Abstractions/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "8.0.0"
+        }
+      },
+=======
+>>>>>>> 91981b3af65b691e761491e617536e50b559050a
       "Microsoft.Extensions.Caching.Memory/8.0.1": {
         "dependencies": {
           "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
@@ -773,6 +788,10 @@
           }
         }
       },
+<<<<<<< HEAD
+      "System.Formats.Asn1/8.0.2": {},
+=======
+>>>>>>> 91981b3af65b691e761491e617536e50b559050a
       "System.IdentityModel.Tokens.Jwt/8.14.0": {
         "dependencies": {
           "Microsoft.IdentityModel.JsonWebTokens": "8.14.0",
@@ -985,6 +1004,30 @@
       "path": "microsoft.entityframeworkcore.sqlserver/8.0.21",
       "hashPath": "microsoft.entityframeworkcore.sqlserver.8.0.21.nupkg.sha512"
     },
+<<<<<<< HEAD
+    "Microsoft.EntityFrameworkCore.Tools/8.0.21": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Jmm3WtUyalpgfHEozcD+q0SmbKwMTVsZCz46ws/YHbePScu3PkNMmhn0iUFvi32djCJBCfOvXtQdnJFyXyW6LA==",
+      "path": "microsoft.entityframeworkcore.tools/8.0.21",
+      "hashPath": "microsoft.entityframeworkcore.tools.8.0.21.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ApiDescription.Server/6.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ckb5EDBUNJdFWyajfXzUIMRkhf52fHZOQuuZg/oiu8y7zDCVwD0iHhew6MnThjHmevanpxL3f5ci2TtHQEN6bw==",
+      "path": "microsoft.extensions.apidescription.server/6.0.5",
+      "hashPath": "microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Abstractions/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3KuSxeHoNYdxVYfg2IRZCThcrlJ1XJqIXkAWikCsbm5C/bCjv7G0WoKDyuR98Q+T607QT2Zl5GsbGRkENcV2yQ==",
+      "path": "microsoft.extensions.caching.abstractions/8.0.0",
+      "hashPath": "microsoft.extensions.caching.abstractions.8.0.0.nupkg.sha512"
+    },
+=======
+>>>>>>> 91981b3af65b691e761491e617536e50b559050a
     "Microsoft.Extensions.Caching.Memory/8.0.1": {
       "type": "package",
       "serviceable": true,

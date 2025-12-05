@@ -1,12 +1,12 @@
 
 using Microsoft.AspNetCore.Mvc;
 using ShorterLinks.Server.DTOs;
-using ShorterLinks.Server.Services;
+using ShorterLinks.Server.Services; 
 
 namespace ShorterLinks.Server.Controllers
 {
     [ApiController]
-    [Route("m/")]
+    [Route("m/")]   
     public class RedirectController : ControllerBase
     {
         private readonly ILinkService _linkService;
@@ -18,10 +18,19 @@ namespace ShorterLinks.Server.Controllers
         public async Task<IActionResult> RedirectToUrl(string shortCode)
         {
             var originalUrl = await _linkService.GetOriginalUrlAsync(shortCode);
-            if(string.IsNullOrEmpty(originalUrl)) return NotFound();
+
+            if (string.IsNullOrEmpty(originalUrl)) return NotFound();
+            Console.WriteLine(originalUrl);
 
             await _linkService.IncrementClickCountAsync(shortCode);
+<<<<<<< HEAD
+            
+            return RedirectPermanent(originalUrl);
+            //return await Redirect(originalUrl);
+            //return Ok(originalUrl);
+=======
             return Ok(new { url = originalUrl });
+>>>>>>> 91981b3af65b691e761491e617536e50b559050a
         }
     }
 }
